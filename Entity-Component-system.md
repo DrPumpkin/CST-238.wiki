@@ -31,23 +31,23 @@ Well, one thing we must understand about entities is that they are completely mo
 For our problem, all we would have to do in our PlayerCollision system is:
     
     [Pseudo code]  
-    Update()
+	Update()
     {
         List<EntityID> players = Manager.GetAllEntitiesWithComponents(PLAYER);
-	List<EntityID> powerups = Manager.GetAllEntitiesWithComponents(POWERUP);
+		List<EntityID> powerups = Manager.GetAllEntitiesWithComponents(POWERUP);
 		
-	foreach(player in players)
-	{
-		foreach(powerup in powerups)
+		foreach(player in players)
 		{
-			if(Collision(player, powerup))
+			foreach(powerup in powerups)
 			{
-				Manager.AddComponentToEntity(player, new PowerupComponent(powerup.type));
-				Manager.DestroyEntity(powerup);
+				if(Collision(player, powerup))
+				{
+					Manager.AddComponentToEntity(player, new PowerupComponent(powerup.type));
+					Manager.DestroyEntity(powerup);
+				}
 			}
 		}
 	}
-    }
 
 Cool right? Now we can add and remove powerups from the player and let the systems handle these changes!
 
