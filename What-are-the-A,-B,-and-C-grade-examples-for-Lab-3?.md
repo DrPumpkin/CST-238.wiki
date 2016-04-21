@@ -1,1 +1,3 @@
 There aren't any examples in the pdf and I have made a lot of progress with my app in the last week but not really worked on linking c++ to it... Just wondering what the expectations are... 
+
+Hey Ryan.  Sorry we did not provide any examples for this lab.  Expectations are will be very lenient considering that.  As long as you show some creativity (i.e. I've seen your project already, you're good on that front) and meet the requirements (i.e. explain your class hierarchy + how you will handle events)...you are good for an 'A' for this lab. :P
