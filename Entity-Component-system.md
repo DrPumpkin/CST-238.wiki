@@ -12,7 +12,9 @@ Say we want to make a platformer game. In OOP the UML for our player character w
 Simple enough. But what if we wanted to add powerups like a jetpack that lets you fly. Well, we could add a boolean m_canFly, or better yet, have a list of gathered powerups and add a bunch of if statements to our Move, Jump, and Attack methods to handle this. Ugh, this code looks ugly and is not very maintainable if we want to release our "Uber OP Powerup DLC" in the future.
 
 "But wait!" the metaphysical representation of you, the reader, says "We have patterns for that, like a state machine or the decorator!"  
-"Well," I reply "what if we want our player to fly **and** shoot lasers out of his eyes?" The state pattern doesn't handle situations like that very well as we can only be in one state at a time. The decorator pattern works. At least until your jetpack runs out of fuel and you don't want your player to fly anymore. It is extremely difficult to remove a decorator from an object after it has been added, or worse, a decorator buried within other decorators. D:
+"Well," I reply "what if we want our player to fly **and** shoot lasers out of his eyes?"  
+The state pattern doesn't handle situations like that very well as we can only be in one state at a time.  
+The decorator pattern works. At least until your jetpack runs out of fuel and you don't want your player to fly anymore. It is extremely difficult to remove a decorator from an object after it has been added, or worse, a decorator buried within other decorators. D:
 
 "Well this sucks, I give up." you say like a complete wimp.  
 "Objection!" I shout and point dramatically. "The contradiction lies in the title of this article!"
