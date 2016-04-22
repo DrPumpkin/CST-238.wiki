@@ -1,4 +1,4 @@
-#Entity/Component system
+#Entity/Component System
 
 https://github.com/GarrettFleischer/EntityFramework
 
