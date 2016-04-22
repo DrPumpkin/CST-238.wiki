@@ -12,7 +12,8 @@ Say we want to make a platformer game. In OOP the UML for our player character w
     +Attack() : void
 
 Simple enough. But what if we wanted to add powerups like a jetpack that lets you fly.  
-Well, we could add a boolean m_canFly, or better yet, have a list of gathered powerups and add a bunch of if statements to our Move, Jump, and Attack methods to handle this. Ugh, this code looks ugly and is not very maintainable if we want to release our "Uber OP Powerup DLC" in the future.
+Well, we could add a boolean m_canFly, or better yet, have a list of gathered powerups and add a bunch of if statements to our Move, Jump, and Attack methods to handle this.  
+Ugh, code like that looks ugly and is not very maintainable if we want to release our "ÜBER OP Powerup DLC" in the future.
 
 "But wait!" the metaphysical representation of you, the reader, says "We have patterns for that, like a state machine or the decorator!"  
 "Well," I reply "what if we want our player to fly ***and*** shoot lasers out of his eyes?"  
