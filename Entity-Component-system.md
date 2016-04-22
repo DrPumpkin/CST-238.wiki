@@ -1,5 +1,7 @@
 #Entity/Component system
 
+https://github.com/GarrettFleischer/EntityFramework
+
 Up until now we have been making extensive use of the Object-Oriented design principle. There is nothing wrong with this per-say, but there are other principles out there, one of which is an entity/component system.
 
 Say we want to make a platformer game. In OOP the UML for our player character would probably look something like this:
@@ -55,6 +57,4 @@ We could do more than just powerups though. What if we wanted to play a cutscene
 Well, we don't want the player to move while this is happening, so we simply remove the MovementComponent from the player, then add it back when the cutscene is over.
 
 So no more modifying the Player class to handle new powerups or specific situations, we simply create new components and update their related systems.
-
-I have a rudimentary C++ example project, but I'd like to clean up the code a bit before attaching it to this wiki. Check back in a day or two.
         
