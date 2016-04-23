@@ -61,4 +61,9 @@ Well, we don't want the player to move while this is happening, so we simply rem
 So no more modifying the Player class to handle new powerups or specific situations, we simply create new components and update their related systems.
 
 Hope at least some of you find this article informative, or God forbid, actually *useful*.
+
+***
+
+Praise and acclamation may be inserted below.
+Dissenters will be shot. 
         
