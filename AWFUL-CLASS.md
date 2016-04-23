@@ -20,3 +20,26 @@ Even this late in the term, I would rather have Bishop take over and assign the 
 Up to now, I've kept my personal feelings for Stew out of the reasons this class is awful.  And, while I fear it may discredit what I said above, I feel Stew needs some personal information about himself that he can't see.  
 
 Stew, your over-inflated ego is what led this class to being as awful as it has been up to now.  From the first day, where you wanted to vaporize Phil using Bishop, to using Phil's GitHub as an example of 'C' quality work, to the veiled insults to the faculty of the CSET department, it's obvious that you think you are better, and can teach better, than all the instructors in CSET.  Let me tell you, you are miserably wrong!  You lectures have been awful, not just in what you cover, but the way you cover them.  You are condescending when you talk to the class, and trying to engage us by saying, "Tell me what to do" is flawed.  If we knew what to do, we wouldn't be taking this class.  If we wanted to teach ourselves this stuff, we wouldn't be attending classes in the first place.  We're here to learn, from licensed instructors, not from egotistical know-it-alls who only measures someones worth by the salary that they will be making.  Speaking of salaries, we all know you're going to Raytheon (way to go, by the way, you get to go help kill people) but you never mentioned, in all your bragging about getting hired there, that it was nepotism that got you hired, since your uncle is one of the higher-ups in the company.
+
+***
+***
+
+Flames thou requested, and inferno thou hast received. XD   
+
+I feel the comments about over-inflated egos and douchebaggery are greatly exaggerated. There exists such a thing as cynical humor. Making sandwiches is a meme for crying out loud. People walk around with it spelled out in bold letters on their t-shirts!  
+Also the example that was given as a "C" grade was in fact a valid example of material that would receive a "C". Just because it was posted by a professor doesn't automatically make it good material. Nor, I believe, was it provided out of malicious intent.
+
+Furthermore, I like the idea of working on a project I actually care about rather than the cookie cutter fare we are normally spoon-fed.  
+As for GitHub, if you plan on continuing in this field, you ***will*** be using it a ***lot***.
+
+We do agree on some things though. I agree that this class should be more focused, and that using 3 technologies was an ill advised idea.  
+I also agree that this class should focus more on the psychological aspect of good design, and why some things work and others don't. Colors are a huge part of it, and we haven't even so much as tickled a discussion on intuitive design.
+
+I also feel the lectures have been fine. A bit more narrow in focus than I would prefer, but it is most assuredly not any worse than being purposefully fed misinformation, and then getting points taken off for not googling the actual solution. (like some classes that shall be left unnamed)  
+I personally don't feel like we are treated condescendingly. And I'm sorry you feel that way, but posting such a thing under an anonymous account and indicating that this is a view shared by the whole class is just plain wrong.
+
+I wish to remain out of your personal vendetta against Stew, but, hypocrisy much?  
+
+    "You get to go help kill people"
+
+Seriously? You criticize him for being arrogant...
