@@ -38,7 +38,7 @@ I also agree that this class should focus more on the psychological aspect of go
 I also feel the lectures have been fine. A bit more narrow in focus than I would prefer, but it is most assuredly not any worse than being purposefully fed misinformation, and then getting points taken off for not googling the actual solution. (like some classes that shall be left unnamed)  
 I personally don't feel like we are treated condescendingly. And I'm sorry you feel that way, but posting such a thing under an anonymous account and indicating that this is a view shared by the whole class is just plain wrong.
 
-I wish to remain out of your personal vendetta against Stew, but, hypocrisy much?  
+I wish to remain out of your personal vendetta against Stu, but, hypocrisy much?  
 
     "You get to go help kill people"
 
