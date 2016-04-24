@@ -44,3 +44,8 @@ Your complaints about "flipped classrooms" are equally idiotic. Go look at any m
 About your Raytheon comment: first off, he does [air traffic controller stuff](http://www.raytheon.com/capabilities/products/atm/), so he more likely gets to help keep people alive, so your point is worthless. Secondly, you were awfully excited that the person you spoke to went to OIT -- why is that, because you thought it gave you an "in" with the company? That can't be it if you have an issue with Stu getting an initial interview, or you'd be a hypocrite on *top* of being a pathetic excuse for a human. Or maybe that's accurate.
 
 You're really grasping at straws here, huh? You already orchestrated your way to bypass something you deemed too difficult. What's the point in doing this too? I'm stoked for you to get into industry someday and try and do this to a superior. I love watching bad people get crushed almost as much as I love watching good people succeed. Maybe with all the time you're saving by using last year's GUI assignments you can try to learn to be a decent human being. I'm not holding my breath, though.
+
+***
+***
+
+[DUNKED ON](https://youtu.be/J9FImc2LOr8?t=22s)
