@@ -43,3 +43,15 @@ I wish to remain out of your personal vendetta against Stu, but, hypocrisy much?
     "You get to go help kill people"
 
 Seriously? You criticize him for being arrogant...
+
+***
+***
+
+Want to learn graphic design? Take graphic design. This class targets the functional, dare I say, programming side. 
+Want to use WPF for your stuff? go to the WPF lectures that Bishop does. 
+I doubt the sandwich comment was a slight at you. 
+Github is an industry standard. 
+Job search info has taken a max of an hour of time total. 
+If you're not willing to teach yourself some things, you have no business in this field. what R U, casul? git gud
+Stu's a genuinely nice and helpful dude. He shouldn't have to apologize for his awkwardness you accidentally interpret as condescension.
+You wanna talk unprofessional? This whole menagerie of compensation for lack of ability is unprofessional. 
