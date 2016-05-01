@@ -1,0 +1,3 @@
+I have noticed that some pushes tend to contain non-source files (either Qt MOC files, or intermediary object files). Before doing a push (or even a commit) do a git status to check what files are queued for the commit. Projects should be "clean"ed (make clean step) but also manually in case the tool misses a file. Pushing compiled object files (or compile time meta data) obfuscates the work performed in the commit. Also it erroneously inflates the git metrics system. 
+
+Similar - Qt has lots of files involved when being compiled,  but the only ones that's should persist into the repository are the Qt project file (.pro) and deployment files (.pri).
